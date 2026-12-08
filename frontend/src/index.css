@@ -1,1 +1,91 @@
 @import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+.leaflet-container {
+  z-index: 0;
+  font-family: inherit;
+}
+
+.route-marker {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 2px solid white;
+  border-radius: 9999px;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 35%);
+}
+
+.route-marker-origin {
+  background: #0284c7;
+}
+
+.route-marker-destination {
+  background: #e11d48;
+}
+
+.ambulance-marker-container {
+  border: 0;
+  background: transparent;
+}
+
+.ambulance-sprite {
+  position: relative;
+  display: block;
+  width: 38px;
+  height: 20px;
+  margin: 5px 2px;
+  border: 2px solid #b91c1c;
+  border-radius: 6px 9px 5px 5px;
+  background: #fff;
+  box-shadow: 0 1px 5px rgb(15 23 42 / 40%);
+}
+
+.ambulance-sprite::before,
+.ambulance-sprite::after {
+  position: absolute;
+  bottom: -4px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #1e293b;
+  content: "";
+}
+
+.ambulance-sprite::before {
+  left: 4px;
+}
+
+.ambulance-sprite::after {
+  right: 4px;
+}
+
+.ambulance-sprite i {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 8px;
+  height: 9px;
+  border-radius: 2px 5px 2px 2px;
+  background: #7dd3fc;
+}
+
+.ambulance-sprite b {
+  position: absolute;
+  top: 0;
+  left: 9px;
+  color: #dc2626;
+  font-size: 13px;
+  line-height: 15px;
+}

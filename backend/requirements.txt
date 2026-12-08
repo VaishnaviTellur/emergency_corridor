@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+networkx
+sumolib
+traci
+pennylane
+torch
+numpy
+pandas
+scikit-learn
+joblib
+pyproj
+rtree

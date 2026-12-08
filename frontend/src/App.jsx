@@ -1,13 +1,7 @@
-import Navbar from './components/Navbar'
-import Home from './pages/Home'
+import CityNavigation from './pages/CityNavigation'
 
 function App() {
-  return (
-    <div className="min-h-screen bg-slate-950 text-white">
-      <Navbar />
-      <Home />
-    </div>
-  )
+  return <CityNavigation />
 }
 
 export default App

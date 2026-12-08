@@ -1,5 +1,5 @@
 {
-    "scenario": "low",
+    "scenario": "mixed",
     "seed": 42,
     "simulation_time": 240,
     "baseline": {
@@ -19,36 +19,36 @@
         "free_flow_time": 67.35,
         "cost_type": "baseline_cost",
         "predicted_congestion_counts": {
-            "Low": 3,
+            "Low": 0,
             "Medium": 0,
-            "High": 0
+            "High": 3
         },
-        "congestion_aware_cost": 67.35
+        "congestion_aware_cost": 202.04
     },
     "enhanced": {
         "path": [
             "S",
-            "C",
-            "D",
+            "A",
+            "B",
             "H"
         ],
         "edges": [
-            "SC",
-            "CD",
-            "DH"
+            "SA",
+            "AB",
+            "BH"
         ],
-        "distance_m": 775.42,
-        "route_cost": 67.35,
-        "free_flow_time": 67.35,
+        "distance_m": 1013.74,
+        "route_cost": 106.26,
+        "free_flow_time": 87.78,
         "cost_type": "dynamic_cost",
         "predicted_congestion_counts": {
-            "Low": 3,
-            "Medium": 0,
+            "Low": 2,
+            "Medium": 1,
             "High": 0
         },
-        "congestion_aware_cost": 67.35
+        "congestion_aware_cost": 106.26
     },
-    "route_changed": false,
+    "route_changed": true,
     "nodes": [
         {
             "id": "S",
@@ -101,7 +101,7 @@
             "baseline_cost": 22.305255579553634,
             "dynamic_cost": 22.305255579553634,
             "congestion": "Low",
-            "confidence": 0.8628520369529724,
+            "confidence": 0.8840526938438416,
             "penalty": 1.0
         },
         {
@@ -111,10 +111,10 @@
             "length": 239.66,
             "speed_limit": 13.89,
             "baseline_cost": 17.254139668826493,
-            "dynamic_cost": 17.254139668826493,
-            "congestion": "Low",
-            "confidence": 0.8095788955688477,
-            "penalty": 1.0
+            "dynamic_cost": 51.762419006479476,
+            "congestion": "High",
+            "confidence": 0.8914052248001099,
+            "penalty": 3.0
         },
         {
             "source": "S",
@@ -125,7 +125,7 @@
             "baseline_cost": 25.24982001439885,
             "dynamic_cost": 25.24982001439885,
             "congestion": "Low",
-            "confidence": 0.9030624032020569,
+            "confidence": 0.7366364598274231,
             "penalty": 1.0
         },
         {
@@ -137,7 +137,7 @@
             "baseline_cost": 28.511159107271414,
             "dynamic_cost": 28.511159107271414,
             "congestion": "Low",
-            "confidence": 0.8751479983329773,
+            "confidence": 0.8753190636634827,
             "penalty": 1.0
         },
         {
@@ -147,10 +147,10 @@
             "length": 307.9,
             "speed_limit": 8.33,
             "baseline_cost": 36.962785114045616,
-            "dynamic_cost": 36.962785114045616,
-            "congestion": "Low",
-            "confidence": 0.51144939661026,
-            "penalty": 1.0
+            "dynamic_cost": 55.444177671068424,
+            "congestion": "Medium",
+            "confidence": 0.4300234615802765,
+            "penalty": 1.5
         },
         {
             "source": "C",
@@ -159,10 +159,10 @@
             "length": 296.0,
             "speed_limit": 13.89,
             "baseline_cost": 21.31029517638589,
-            "dynamic_cost": 21.31029517638589,
-            "congestion": "Low",
-            "confidence": 0.8657948970794678,
-            "penalty": 1.0
+            "dynamic_cost": 63.93088552915766,
+            "congestion": "High",
+            "confidence": 0.8957461714744568,
+            "penalty": 3.0
         },
         {
             "source": "D",
@@ -171,10 +171,10 @@
             "length": 239.76,
             "speed_limit": 8.33,
             "baseline_cost": 28.782713085234093,
-            "dynamic_cost": 28.782713085234093,
-            "congestion": "Low",
-            "confidence": 0.5873597264289856,
-            "penalty": 1.0
+            "dynamic_cost": 86.34813925570228,
+            "congestion": "High",
+            "confidence": 0.9975026249885559,
+            "penalty": 3.0
         },
         {
             "source": "E",
@@ -185,7 +185,7 @@
             "baseline_cost": 28.64362850971922,
             "dynamic_cost": 28.64362850971922,
             "congestion": "Low",
-            "confidence": 0.8560692667961121,
+            "confidence": 0.7475738525390625,
             "penalty": 1.0
         },
         {
@@ -195,10 +195,10 @@
             "length": 346.87,
             "speed_limit": 8.33,
             "baseline_cost": 41.64105642256903,
-            "dynamic_cost": 41.64105642256903,
-            "congestion": "Low",
-            "confidence": 0.49219202995300293,
-            "penalty": 1.0
+            "dynamic_cost": 62.46158463385355,
+            "congestion": "Medium",
+            "confidence": 0.5357866287231445,
+            "penalty": 1.5
         }
     ]
 }

@@ -7,6 +7,8 @@ DATASET_DIR = BASE_DIR / "datasets"
 MODEL_DIR = BASE_DIR / "models"
 
 NETWORK_FILE = SUMO_DIR / "network.net.xml"
+CITY_OSM_FILE = SUMO_DIR / "tumakuru-city.osm.xml"
+CITY_NETWORK_FILE = SUMO_DIR / "tumakuru-city.net.xml"
 NODES_FILE = SUMO_DIR / "nodes.nod.xml"
 EDGES_FILE = SUMO_DIR / "edges.edg.xml"
 ROUTES_FILE = SUMO_DIR / "traffic.rou.xml"
@@ -17,6 +19,7 @@ DATASET_FILE = DATASET_DIR / "traffic_data.csv"
 MODEL_FILE = MODEL_DIR / "vqc_model.pt"
 SCALER_FILE = MODEL_DIR / "scaler.joblib"
 METRICS_FILE = MODEL_DIR / "metrics.json"
+TRAINING_HISTORY_FILE = MODEL_DIR / "training_history.json"
 
 FEATURE_COLUMNS = [
     "density",
@@ -34,6 +37,10 @@ RANDOM_SEED = 42
 SIMULATION_DURATION = 600
 WARMUP_STEPS = 120
 SAMPLE_INTERVAL = 15
+CITY_SIMULATION_DURATION = 1800
+CITY_CENTER_LATITUDE = 13.3285139
+CITY_CENTER_LONGITUDE = 77.1265622
+CITY_MAX_SNAP_METERS = 120.0
 
 ROUTING_EDGES = [
     "SA", "AB", "BH",

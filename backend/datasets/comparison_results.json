@@ -1,5 +1,5 @@
 {
-    "scenario": "mixed",
+    "scenario": "high",
     "seed": 42,
     "simulation_time": 240,
     "baseline": {
@@ -19,11 +19,11 @@
         "free_flow_time": 67.35,
         "cost_type": "baseline_cost",
         "predicted_congestion_counts": {
-            "Low": 0,
+            "Low": 1,
             "Medium": 0,
-            "High": 3
+            "High": 2
         },
-        "congestion_aware_cost": 202.04,
+        "congestion_aware_cost": 167.53,
         "completed": false,
         "route": [
             "ENTRY",
@@ -33,53 +33,53 @@
             "EXIT"
         ],
         "requested_departure": 240.0,
-        "actual_departure": 278.0,
+        "actual_departure": 240.0,
         "arrival_time": null,
         "travel_time": null,
         "driving_time": null,
-        "insertion_delay": 38.0,
-        "waiting_time": 36.0,
-        "last_observed_time_loss": 301.4737401367749,
+        "insertion_delay": 0.0,
+        "waiting_time": 251.0,
+        "last_observed_time_loss": 331.5662080279703,
         "status": "Not arrived before simulation ended"
     },
     "enhanced": {
         "path": [
             "S",
-            "A",
-            "B",
+            "E",
+            "F",
             "H"
         ],
         "edges": [
-            "SA",
-            "AB",
-            "BH"
+            "SE",
+            "EF",
+            "FH"
         ],
-        "distance_m": 1013.74,
-        "route_cost": 106.26,
-        "free_flow_time": 87.78,
+        "distance_m": 1095.45,
+        "route_cost": 128.98,
+        "free_flow_time": 95.53,
         "cost_type": "dynamic_cost",
         "predicted_congestion_counts": {
-            "Low": 2,
-            "Medium": 1,
+            "Low": 1,
+            "Medium": 2,
             "High": 0
         },
-        "congestion_aware_cost": 106.26,
+        "congestion_aware_cost": 128.98,
         "completed": true,
         "route": [
             "ENTRY",
-            "SA",
-            "AB",
-            "BH",
+            "SE",
+            "EF",
+            "FH",
             "EXIT"
         ],
         "requested_departure": 240.0,
         "actual_departure": 240.0,
-        "arrival_time": 371.0,
-        "travel_time": 131.0,
-        "driving_time": 131.0,
+        "arrival_time": 427.0,
+        "travel_time": 187.0,
+        "driving_time": 187.0,
         "insertion_delay": 0.0,
         "waiting_time": 0.0,
-        "last_observed_time_loss": 11.110356901188537,
+        "last_observed_time_loss": 58.96355430675635,
         "status": "Arrived"
     },
     "route_changed": true,
@@ -133,10 +133,10 @@
             "length": 309.82,
             "speed_limit": 13.89,
             "baseline_cost": 22.305255579553634,
-            "dynamic_cost": 22.305255579553634,
-            "congestion": "Low",
-            "confidence": 0.8840526938438416,
-            "penalty": 1.0
+            "dynamic_cost": 33.45788336933045,
+            "congestion": "Medium",
+            "confidence": 0.5957207083702087,
+            "penalty": 1.5
         },
         {
             "source": "S",
@@ -145,10 +145,10 @@
             "length": 239.66,
             "speed_limit": 13.89,
             "baseline_cost": 17.254139668826493,
-            "dynamic_cost": 51.762419006479476,
-            "congestion": "High",
-            "confidence": 0.8914052248001099,
-            "penalty": 3.0
+            "dynamic_cost": 17.254139668826493,
+            "congestion": "Low",
+            "confidence": 0.6032578945159912,
+            "penalty": 1.0
         },
         {
             "source": "S",
@@ -157,10 +157,10 @@
             "length": 350.72,
             "speed_limit": 13.89,
             "baseline_cost": 25.24982001439885,
-            "dynamic_cost": 25.24982001439885,
-            "congestion": "Low",
-            "confidence": 0.7366364598274231,
-            "penalty": 1.0
+            "dynamic_cost": 37.874730021598275,
+            "congestion": "Medium",
+            "confidence": 0.5513098239898682,
+            "penalty": 1.5
         },
         {
             "source": "A",
@@ -169,10 +169,10 @@
             "length": 396.02,
             "speed_limit": 13.89,
             "baseline_cost": 28.511159107271414,
-            "dynamic_cost": 28.511159107271414,
-            "congestion": "Low",
-            "confidence": 0.8753190636634827,
-            "penalty": 1.0
+            "dynamic_cost": 42.76673866090712,
+            "congestion": "Medium",
+            "confidence": 0.5615934133529663,
+            "penalty": 1.5
         },
         {
             "source": "B",
@@ -183,7 +183,7 @@
             "baseline_cost": 36.962785114045616,
             "dynamic_cost": 55.444177671068424,
             "congestion": "Medium",
-            "confidence": 0.4300234615802765,
+            "confidence": 0.6376782655715942,
             "penalty": 1.5
         },
         {
@@ -195,7 +195,7 @@
             "baseline_cost": 21.31029517638589,
             "dynamic_cost": 63.93088552915766,
             "congestion": "High",
-            "confidence": 0.8957461714744568,
+            "confidence": 0.9832471013069153,
             "penalty": 3.0
         },
         {
@@ -207,7 +207,7 @@
             "baseline_cost": 28.782713085234093,
             "dynamic_cost": 86.34813925570228,
             "congestion": "High",
-            "confidence": 0.9975026249885559,
+            "confidence": 0.9994291663169861,
             "penalty": 3.0
         },
         {
@@ -219,7 +219,7 @@
             "baseline_cost": 28.64362850971922,
             "dynamic_cost": 28.64362850971922,
             "congestion": "Low",
-            "confidence": 0.7475738525390625,
+            "confidence": 0.6259591579437256,
             "penalty": 1.0
         },
         {
@@ -231,196 +231,196 @@
             "baseline_cost": 41.64105642256903,
             "dynamic_cost": 62.46158463385355,
             "congestion": "Medium",
-            "confidence": 0.5357866287231445,
+            "confidence": 0.6893722414970398,
             "penalty": 1.5
         }
     ],
     "comparison": {
         "time_saved_seconds": null,
         "travel_time_improvement_percent": null,
-        "distance_difference_m": 238.32,
-        "high_congestion_edges_avoided": 3
+        "distance_difference_m": 320.03,
+        "high_congestion_edges_avoided": 2
     },
     "predictions": [
         {
             "edge_id": "SA",
-            "density": 1.6138402943644699,
-            "average_speed": 13.332892925785416,
+            "density": 22.593764121102577,
+            "average_speed": 10.386485430549085,
             "queue_length": 0,
-            "occupancy": 0.008069201471822348,
-            "vehicle_count": 1,
+            "occupancy": 0.11296882060551289,
+            "vehicle_count": 14,
             "free_flow_speed": 13.89,
             "length_m": 309.82,
-            "class_id": 0,
-            "congestion": "Low",
-            "confidence": 0.8840526938438416,
+            "class_id": 1,
+            "congestion": "Medium",
+            "confidence": 0.5957207083702087,
             "probabilities": {
-                "Low": 0.8840526938438416,
-                "Medium": 0.11188893765211105,
-                "High": 0.004058375954627991
+                "Low": 0.3959958255290985,
+                "Medium": 0.5957207083702087,
+                "High": 0.008283454924821854
             },
-            "actual_class_id": 0,
-            "actual_congestion": "Low"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         },
         {
             "edge_id": "AB",
-            "density": 3.7876874905307814,
-            "average_speed": 13.617844347634353,
+            "density": 20.2009999494975,
+            "average_speed": 10.194628286614616,
             "queue_length": 0,
-            "occupancy": 0.018938437452653906,
-            "vehicle_count": 3,
+            "occupancy": 0.10441872021715272,
+            "vehicle_count": 16,
             "free_flow_speed": 13.89,
             "length_m": 396.02,
-            "class_id": 0,
-            "congestion": "Low",
-            "confidence": 0.8753190636634827,
+            "class_id": 1,
+            "congestion": "Medium",
+            "confidence": 0.5615934133529663,
             "probabilities": {
-                "Low": 0.8753190636634827,
-                "Medium": 0.120686836540699,
-                "High": 0.003994041588157415
+                "Low": 0.4290412366390228,
+                "Medium": 0.5615934133529663,
+                "High": 0.009365278296172619
             },
-            "actual_class_id": 0,
-            "actual_congestion": "Low"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         },
         {
             "edge_id": "BH",
-            "density": 12.99123091912959,
-            "average_speed": 6.545982394166375,
+            "density": 68.20396232543034,
+            "average_speed": 5.532871443003607,
             "queue_length": 0,
-            "occupancy": 0.06495615459564794,
-            "vehicle_count": 4,
+            "occupancy": 0.3410198116271517,
+            "vehicle_count": 21,
             "free_flow_speed": 8.33,
             "length_m": 307.9,
             "class_id": 1,
             "congestion": "Medium",
-            "confidence": 0.4300234615802765,
+            "confidence": 0.6376782655715942,
             "probabilities": {
-                "Low": 0.42968371510505676,
-                "Medium": 0.4300234615802765,
-                "High": 0.14029285311698914
+                "Low": 0.15724827349185944,
+                "Medium": 0.6376782655715942,
+                "High": 0.20507346093654633
             },
-            "actual_class_id": 0,
-            "actual_congestion": "Low"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         },
         {
             "edge_id": "SC",
-            "density": 52.15722273220396,
-            "average_speed": 2.037849172821759,
+            "density": 16.690311274305266,
+            "average_speed": 11.92255628315667,
             "queue_length": 0,
-            "occupancy": 0.26644657970750646,
-            "vehicle_count": 25,
+            "occupancy": 0.08561926947999306,
+            "vehicle_count": 8,
             "free_flow_speed": 13.89,
             "length_m": 239.66,
-            "class_id": 2,
-            "congestion": "High",
-            "confidence": 0.8914052248001099,
+            "class_id": 0,
+            "congestion": "Low",
+            "confidence": 0.6032578945159912,
             "probabilities": {
-                "Low": 0.06840280443429947,
-                "Medium": 0.04019198566675186,
-                "High": 0.8914052248001099
+                "Low": 0.6032578945159912,
+                "Medium": 0.39147621393203735,
+                "High": 0.005265910644084215
             },
-            "actual_class_id": 2,
-            "actual_congestion": "High"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         },
         {
             "edge_id": "CD",
-            "density": 54.054054054054056,
-            "average_speed": 1.785238050543004,
-            "queue_length": 0,
-            "occupancy": 0.2709858145045276,
-            "vehicle_count": 32,
+            "density": 64.1891891891892,
+            "average_speed": 0.5456941057639991,
+            "queue_length": 32,
+            "occupancy": 0.32725714335310296,
+            "vehicle_count": 38,
             "free_flow_speed": 13.89,
             "length_m": 296.0,
             "class_id": 2,
             "congestion": "High",
-            "confidence": 0.8957461714744568,
+            "confidence": 0.9832471013069153,
             "probabilities": {
-                "Low": 0.06869412213563919,
-                "Medium": 0.03555971384048462,
-                "High": 0.8957461714744568
+                "Low": 0.013159219175577164,
+                "Medium": 0.003593670902773738,
+                "High": 0.9832471013069153
             },
             "actual_class_id": 2,
             "actual_congestion": "High"
         },
         {
             "edge_id": "DH",
-            "density": 116.78345011678346,
-            "average_speed": 0.9655002500090354,
-            "queue_length": 10,
-            "occupancy": 0.5745991234525248,
-            "vehicle_count": 28,
+            "density": 120.95428762095429,
+            "average_speed": 0.6214177963757406,
+            "queue_length": 13,
+            "occupancy": 0.6047714381047714,
+            "vehicle_count": 29,
             "free_flow_speed": 8.33,
             "length_m": 239.76,
             "class_id": 2,
             "congestion": "High",
-            "confidence": 0.9975026249885559,
+            "confidence": 0.9994291663169861,
             "probabilities": {
-                "Low": 0.001026379643008113,
-                "Medium": 0.0014710300602018833,
-                "High": 0.9975026249885559
+                "Low": 0.00024218624457716942,
+                "Medium": 0.0003286785795353353,
+                "High": 0.9994291663169861
             },
             "actual_class_id": 2,
             "actual_congestion": "High"
         },
         {
             "edge_id": "SE",
-            "density": 8.553832116788321,
-            "average_speed": 11.28770365146979,
+            "density": 27.08713503649635,
+            "average_speed": 6.202057128903019,
             "queue_length": 0,
-            "occupancy": 0.036492795116544484,
-            "vehicle_count": 6,
+            "occupancy": 0.13543567518248173,
+            "vehicle_count": 19,
             "free_flow_speed": 13.89,
             "length_m": 350.72,
-            "class_id": 0,
-            "congestion": "Low",
-            "confidence": 0.7366364598274231,
+            "class_id": 1,
+            "congestion": "Medium",
+            "confidence": 0.5513098239898682,
             "probabilities": {
-                "Low": 0.7366364598274231,
-                "Medium": 0.25686347484588623,
-                "High": 0.006500030867755413
+                "Low": 0.2864139676094055,
+                "Medium": 0.5513098239898682,
+                "High": 0.16227620840072632
             },
-            "actual_class_id": 0,
-            "actual_congestion": "Low"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         },
         {
             "edge_id": "EF",
-            "density": 10.05378776454029,
-            "average_speed": 12.190451868678066,
+            "density": 13.8239581762429,
+            "average_speed": 11.447244682177319,
             "queue_length": 0,
-            "occupancy": 0.05026893882270145,
-            "vehicle_count": 8,
+            "occupancy": 0.07481508135085227,
+            "vehicle_count": 11,
             "free_flow_speed": 13.89,
             "length_m": 397.86,
             "class_id": 0,
             "congestion": "Low",
-            "confidence": 0.7475738525390625,
+            "confidence": 0.6259591579437256,
             "probabilities": {
-                "Low": 0.7475738525390625,
-                "Medium": 0.24751576781272888,
-                "High": 0.004910279531031847
+                "Low": 0.6259591579437256,
+                "Medium": 0.36803358793258667,
+                "High": 0.0060072704218328
             },
             "actual_class_id": 0,
             "actual_congestion": "Low"
         },
         {
             "edge_id": "FH",
-            "density": 31.71216882405512,
-            "average_speed": 5.814441447643339,
+            "density": 66.3072620866607,
+            "average_speed": 5.971308686781137,
             "queue_length": 0,
-            "occupancy": 0.1585608441202756,
-            "vehicle_count": 11,
+            "occupancy": 0.3330800431902772,
+            "vehicle_count": 23,
             "free_flow_speed": 8.33,
             "length_m": 346.87,
             "class_id": 1,
             "congestion": "Medium",
-            "confidence": 0.5357866287231445,
+            "confidence": 0.6893722414970398,
             "probabilities": {
-                "Low": 0.2499140501022339,
-                "Medium": 0.5357866287231445,
-                "High": 0.2142992913722992
+                "Low": 0.1455444097518921,
+                "Medium": 0.6893722414970398,
+                "High": 0.1650833636522293
             },
-            "actual_class_id": 0,
-            "actual_congestion": "Low"
+            "actual_class_id": 1,
+            "actual_congestion": "Medium"
         }
     ]
 }

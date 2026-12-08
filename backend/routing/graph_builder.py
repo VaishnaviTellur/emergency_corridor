@@ -30,6 +30,10 @@ def build_graph():
 
         length = float(edge.getLength())
         speed = float(edge.getSpeed())
+        geometry = [
+            [float(x), float(y)]
+            for x, y in edge.getShape()
+        ]
 
         if length <= 0 or speed <= 0:
             raise ValueError(
@@ -62,7 +66,8 @@ def build_graph():
             speed_limit=speed,
             baseline_cost=baseline_cost,
             dynamic_cost=baseline_cost,
-            congestion="Unknown"
+            congestion="Unknown",
+            geometry=geometry
         )
 
     return graph

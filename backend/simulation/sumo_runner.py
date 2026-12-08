@@ -29,7 +29,7 @@ def sumo_session(
     binary = shutil.which(executable)
 
     if binary is None:
-        raise RuntimeError(
+        raise FileNotFoundError(
             f"{executable} not found in PATH."
         )
 
